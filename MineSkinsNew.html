@@ -612,7 +612,7 @@ alert("本站已停止支持，本站所提供的皮肤获取、预览、下载�
   <!-- 免责 -->
   <div class="disclaimer">
     <i class="fas fa-exclamation-triangle"></i>
-    <span>内容来自网络公开资源，若涉及侵权请与 <strong>lkjy-coding (lkjy)</strong> 联系。<strong>当前本站点已停止支持。相关仓库已设置为Private，本站的皮肤获取、预览、下载等服务也将不再可用。后续将会彻底关停站点。</strong></span>
+    <span>内容来自网络公开资源。<strong>当前本站点已停止支持。相关仓库已设置为Private，本站的皮肤获取、预览、下载等服务也将不再可用。后续将会彻底关停站点。</strong></span>
     <i class="fas fa-envelope" style="opacity:0.6;"></i>
   </div>
 
@@ -654,7 +654,7 @@ alert("本站已停止支持，本站所提供的皮肤获取、预览、下载�
   <!-- 页脚 -->
   <div class="footer-note">
     <span><i class="far fa-copyright"></i> MineSkins · 非盈利项目</span>
-    <span><i class="fas fa-code-branch"></i> 数据来源于 GitHub 公开仓库</span>
+    <span><i class="fas fa-code-branch"></i> 数据来源于 GitHub 仓库</span>
     <span><i class="fas fa-folder-tree"></i> 支持嵌套文件夹</span>
   </div>
 </div>
@@ -817,7 +817,7 @@ alert("本站已停止支持，本站所提供的皮肤获取、预览、下载�
         grid.innerHTML = `
           <div class="empty-state">
             <i class="fas fa-folder-open"></i>
-            未找到匹配的图片文件
+            【站点已停止支持，皮肤功能不可用】未找到匹配的图片文件
             <br><small style="display:block; margin-top:8px;">尝试调整筛选条件或搜索词</small>
           </div>
         `;
@@ -872,12 +872,12 @@ alert("本站已停止支持，本站所提供的皮肤获取、预览、下载�
         if (!response.ok) {
           let errorMsg = `GitHub API 异常 (${response.status})`;
           if (response.status === 403) errorMsg = 'API 请求受限，请稍后重试';
-          else if (response.status === 404) errorMsg = '仓库或分支不存在，请确认 lkjy-coding/MinecraftSkins 及 main 分支';
+          else if (response.status === 404) errorMsg = '【站点已停止支持，皮肤功能不可用】仓库或分支不存在，请确认 lkjy-coding/MinecraftSkins 及 main 分支';
           grid.innerHTML = `
             <div class="empty-state">
               <i class="fas fa-exclamation-circle"></i>
               ${errorMsg}
-              <br><small style="display:block; margin-top:8px;">点击 “刷新” 重试</small>
+              <br><small style="display:block; margin-top:8px;">站点已终止支持，刷新将无效</small>
             </div>
           `;
           countSpan.textContent = '?';
