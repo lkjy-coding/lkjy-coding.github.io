@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:58:57.560Z",
+  "generatedAt": "2026-12-27T14:12:47.890Z",
   "total": 25,
   "files": [
     {
@@ -40,7 +40,7 @@
       "type": "md",
       "desc": "",
       "tag": "",
-      "content": "# Florr\n\n##### Web 游戏\n\n::::needfix()\n\nFlorr 是一款风靡 AcWing 的网页端游戏，由 M28 Games 开发，主要玩法是收集“花瓣”，对抗敌人。域名为<https://florr.io/>。\n\n目前能追查到在AcWing上最早的关于Florr的帖子是[2025-02-24 21:29:53 Air_45发布的帖子](https://www.acwing.com/file_system/file/content/whole/index/content/13052282/)，而最早的直接提及游戏内容的帖子是[2025-05-05 12:35:28 LiamZou发布的帖子](https://www.acwing.com/file_system/file/content/whole/index/content/13430052/)。\n"
+      "content": "# Florr\n\n##### Web 游戏\n\n::::needfix()\n\nFlorr 是一款风靡 AcWing 的网页端游戏，由 M28 Games 开发，主要玩法是收集“花瓣”，对抗敌人。域名为<https://florr.io/>。\n\n目前能追查到在AcWing上最早的关于Florr的帖子是[2025-02-24 21:29:53 Air_45发布的帖子](https://www.acwing.com/file_system/file/content/whole/index/content/13052282/)，而最早的直接提及游戏内容的帖子是[2025-05-05 12:35:28 LiamZou发布的帖子](https://www.acwing.com/file_system/file/content/whole/index/content/13430052/)。\n\n::::correct[我们有更多信息...]\n\n可见[这篇分享](https://www.acwing.com/blog/content/86667/)。\n\n::::\n"
     },
     {
       "path": "index.md",
