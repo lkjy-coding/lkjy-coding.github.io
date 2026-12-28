@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T14:12:47.890Z",
-  "total": 25,
+  "generatedAt": "2026-12-28T14:11:06.867Z",
+  "total": 26,
   "files": [
     {
       "path": "【警告】关于尼日利亚事件.md",
@@ -31,6 +31,16 @@
       "desc": "",
       "tag": "",
       "content": "# €€£\n\n##### 社区梗\n\n::::error[免责声明]\n\n**本条目仅解释社区梗，不对任何个人及集体进行讽刺、批评。**\n\n::::\n\n::::warning[请选择正确的字库/Please select the correct font library]\n\n如果不能够正常显示本文档的部分内容，请依次尝试以下字库：\n\n- UTF-8 **（最推荐）**\n- Unicode\n\nIf some content in this document cannot be displayed properly, please try the following font libraries in order:\n\n- UTF-8 **(Most recommended)**\n- Unicode\n\n::::\n\n**€€£** 是 AcWing 社区对于[某组织](https://www.ccf.org.cn/)的戏称。\n\n该梗意在说明近期[某组织](https://www.ccf.org.cn/)收费过高。\n\n## 梗的背景\n\n[推荐先行阅读，补充部分背景。](https://www.ccf.org.cn/Intro_CCF/2021-03-16/533517.shtml)\n\n::::correct[长话短说]\n\n简单来说，[此梗所指代的对象](https://www.ccf.org.cn/)主办[一](https://gesp.ccf.org.cn/)[些](https://baike.baidu.com/item/CSP-J/68272009)[比](https://baike.baidu.com/item/CSP-S/68047734)[赛](https://gesp.ccf.org.cn/101/attach/1767257115983904.pdf)，然后收取报名费。\n然而近期报名费偏高（RMB310、RMB560 均有佐证）。\n\n::::\n\n~~（其实长话短说里的已经很详细了）~~\n\n## 梗的来源\n\n::::needfix()\n\n梗的真实来源暂不可考，但符号相关可以稍作解释：\n\n€ 为欧元符号，£ 为英镑符号。\n"
+    },
+    {
+      "path": "Ashflor.md",
+      "name": "Ashflor.md",
+      "title": "Ashflor",
+      "ext": ".md",
+      "type": "md",
+      "desc": "",
+      "tag": "",
+      "content": "# Ashflor\n\n##### 网页游戏\n\n::::warning[请和 Florr （`florr.io`） 进行区分]\n\n**Ashflor 并非 Florr，而是 Florr 的一个开源二创。** 请注意区分。\n\n::::\n\n域名：<https://ashflor.com/>\n\n**Ashflor** 是 Florr 的一个开源二创。由于近期 **Florr 的开发者 M28 Games 不知道咋了，强制要求游客玩家在达到一定等级后绑定账号**，因此热度升温。\n\n::::needfix()\n"
     },
     {
       "path": "Florr.md",
